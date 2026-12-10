@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ofertas 360 Habana - Catálogo</title>
+<meta name="description" content="Catálogo de productos de Ofertas 360 Habana. Mira precios y fotos, y escríbenos para hacer tu pedido.">
+<meta name="theme-color" content="#10263B">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ofertas 360 Habana - Catálogo">
+<meta property="og:description" content="Mira nuestros productos, precios y fotos. Escríbenos por WhatsApp para hacer tu pedido.">
+<meta property="og:locale" content="es_CU">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light dark;
+    --marino:#10263B;
+    --marino-2:#183652;
+    --turquesa:#14A39A;
+    --sol:#FFC52E;
+    /* Modo claro */
+    --fondo:#F5F8F9;
+    --sup:#FFFFFF;
+    --sup2:#E8EEF1;
+    --texto:#1A2B3A;
+    --suave:#5B6E7C;
+    --linea:#DFE7EB;
+    --titulo:#10263B;
+    --acento:#0A6B65;
+    --barra:rgba(245,248,249,.96);
+    --chip-on-bg:#10263B;
+    --chip-on-tx:#FFFFFF;
+    --foco:#10263B;
+    --titulos:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+    --cuerpo:"DM Sans","Segoe UI",system-ui,sans-serif;
+  }
+  /* Modo oscuro (cuando el teléfono está en modo oscuro) */
+  @media (prefers-color-scheme: dark){
+    :root{
+      --fondo:#0C1822;
+      --sup:#14283A;
+      --sup2:#1B3349;
+      --texto:#E8F0F5;
+      --suave:#A9BDCB;
+      --linea:#2A4259;
+      --titulo:#FFFFFF;
+      --acento:#4FD1C5;
+      --barra:rgba(12,24,34,.96);
+      --chip-on-bg:#FFC52E;
+      --chip-on-tx:#10263B;
+      --foco:#FFC52E;
+    }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--cuerpo);background:var(--fondo);color:var(--texto);line-height:1.5;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+  .hero :focus-visible, footer :focus-visible{outline-color:var(--sol)}
+
+  /* ---------- Cabecera ---------- */
+  .hero{background:var(--marino);color:#fff;padding:32px 20px 40px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;background:var(--turquesa);opacity:.18}
+  .hero-in{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:22px;position:relative}
+  .logo{flex:none;width:92px;height:92px;border-radius:50%;border:4px solid var(--turquesa);display:grid;place-items:center;position:relative;font-family:var(--titulos);font-weight:800;font-size:30px;letter-spacing:-1px;background:var(--marino-2);color:#fff}
+  .logo::after{content:"";position:absolute;width:20px;height:20px;border-radius:50%;background:var(--sol);top:-4px;right:6px;border:3px solid var(--marino)}
+  .hero h1{font-family:var(--titulos);font-weight:800;font-size:clamp(30px,6vw,52px);line-height:1.05;letter-spacing:-.02em;color:#fff}
+  .hero p{margin-top:8px;color:#C5D4DE;font-size:clamp(15px,2.4vw,18px);max-width:520px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:999px;border:0;font-weight:700;text-decoration:none;font-size:15px;transition:background .15s,transform .15s}
+  .btn-wa{background:#25D366;color:#073B1B}
+  .btn-wa:hover{background:#3BE07A}
+  .btn-llamar{background:var(--sol);color:#3A2B00}
+  .btn-llamar:hover{background:#FFD45E}
+  .hero .acciones{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+
+  /* ---------- Barra de filtros ---------- */
+  .barra{position:sticky;top:0;z-index:20;background:var(--barra);backdrop-filter:blur(6px);border-bottom:1px solid var(--linea)}
+  .barra-in{max-width:1100px;margin:0 auto;padding:12px 20px;display:flex;flex-direction:column;gap:10px}
+  .buscar{position:relative}
+  .buscar input{width:100%;padding:12px 16px 12px 44px;border-radius:999px;border:2px solid var(--linea);background:var(--sup);font:inherit;font-size:16px;color:var(--texto)}
+  .buscar input::placeholder{color:var(--suave);opacity:1}
+  .buscar input:focus{outline:none;border-color:var(--acento)}
+  .buscar svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--suave)}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;padding:8px 16px;border-radius:999px;border:2px solid var(--linea);background:var(--sup);color:var(--texto);font-weight:500;font-size:14.5px;transition:all .15s}
+  .chip:hover{border-color:var(--acento)}
+  .chip[aria-pressed="true"]{background:var(--chip-on-bg);border-color:var(--chip-on-bg);color:var(--chip-on-tx)}
+
+  /* ---------- Catálogo ---------- */
+  main{max-width:1100px;margin:0 auto;padding:12px 20px 60px}
+  .categoria{margin-top:38px}
+  .categoria > h2{font-family:var(--titulos);font-weight:800;font-size:clamp(26px,4.5vw,36px);letter-spacing:-.02em;color:var(--titulo);display:flex;align-items:center;gap:12px}
+  .categoria > h2::before{content:"";width:10px;height:32px;border-radius:5px;background:var(--turquesa)}
+  .seccion{margin-top:24px}
+  .seccion h3{font-family:var(--titulos);font-weight:600;font-size:20px;color:var(--acento);margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid var(--linea)}
+  .rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+  .tarjeta{background:var(--sup);color:var(--texto);border:1px solid var(--linea);border-radius:14px;overflow:hidden;text-align:left;display:flex;flex-direction:column;transition:border-color .15s,transform .15s;padding:0}
+  .tarjeta:hover{border-color:var(--acento);transform:translateY(-3px)}
+  .foto{position:relative;aspect-ratio:4/3;background:var(--sup2);overflow:hidden}
+  .foto img{width:100%;height:100%;object-fit:cover}
+  .nfotos{position:absolute;right:8px;bottom:8px;background:rgba(16,38,59,.9);color:#fff;font-size:12px;padding:3px 9px;border-radius:999px;font-weight:500}
+  .info{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .info h4{font-size:16px;font-weight:700;line-height:1.3;color:var(--texto)}
+  .info p{font-size:14px;color:var(--suave);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .precio{margin-top:auto;padding-top:4px;font-family:var(--titulos);font-weight:800;font-size:22px;color:var(--titulo)}
+  .precio small{font-family:var(--cuerpo);font-weight:500;font-size:13px;color:var(--suave)}
+  .vacio{text-align:center;padding:60px 20px;color:var(--suave)}
+  .vacio strong{display:block;font-size:20px;color:var(--texto);margin-bottom:6px}
+
+  /* ---------- Detalle del producto ---------- */
+  dialog{border:0;border-radius:18px;padding:0;width:min(900px,calc(100% - 24px));max-height:calc(100dvh - 24px);margin:auto;background:var(--sup);color:var(--texto);overflow:auto;position:fixed}
+  dialog::backdrop{background:rgba(5,14,22,.78)}
+  .det{display:grid;grid-template-columns:1fr}
+  @media(min-width:760px){.det{grid-template-columns:1.1fr 1fr}}
+  .gal{background:var(--sup2)}
+  .gal-main{aspect-ratio:4/3;overflow:hidden}
+  .gal-main img{width:100%;height:100%;object-fit:cover}
+  .miniaturas{display:flex;gap:8px;padding:10px;overflow-x:auto}
+  .mini{flex:none;width:62px;height:62px;border-radius:8px;overflow:hidden;border:3px solid transparent;padding:0;background:var(--sup)}
+  .mini[aria-current="true"]{border-color:var(--acento)}
+  .mini img{width:100%;height:100%;object-fit:cover}
+  .det-info{padding:24px 24px 26px;display:flex;flex-direction:column;gap:10px}
+  .det-info .ruta{font-size:13.5px;color:var(--acento);font-weight:700}
+  .det-info h2{font-family:var(--titulos);font-weight:800;font-size:28px;line-height:1.15;letter-spacing:-.01em;color:var(--titulo)}
+  .det-info .precio{font-size:32px;margin:0;padding:0}
+  .det-info .desc{color:var(--suave);white-space:pre-line}
+  .det-info .tel{font-weight:700;color:var(--texto)}
+  .det-acciones{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+  .cerrar{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:#10263B;font-size:22px;line-height:1;z-index:2;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+  .cerrar:hover{background:var(--sol)}
+  .cerrar:focus-visible{outline-color:var(--sol)}
+
+  /* ---------- Pie ---------- */
+  footer{background:var(--marino);color:#C5D4DE;padding:34px 20px}
+  .pie-in{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+  footer strong{font-family:var(--titulos);font-size:22px;color:#fff;display:block}
+  footer a{color:var(--sol);font-weight:700;text-decoration:none}
+  footer a:hover{text-decoration:underline}
+
+  @media(max-width:520px){
+    .logo{width:70px;height:70px;font-size:23px;border-width:3px}
+    .logo::after{width:16px;height:16px}
+    .hero-in{gap:14px}
+    .rejilla{grid-template-columns:repeat(2,1fr);gap:12px}
+    .info h4{font-size:15px}
+    .precio{font-size:19px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="logo" aria-hidden="true">360</div>
+    <div>
+      <h1 id="nombre-negocio">Ofertas 360 Habana</h1>
+      <p id="lema"></p>
+      <div class="acciones" id="acciones-hero"></div>
+    </div>
+  </div>
+</header>
+
+<div class="barra">
+  <div class="barra-in">
+    <label class="buscar">
+      <span class="sr" style="position:absolute;left:-9999px">Buscar producto</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="buscador" type="search" placeholder="Buscar producto" autocomplete="off">
+    </label>
+    <div class="chips" id="chips" role="group" aria-label="Categorías"></div>
+  </div>
+</div>
+
+<main id="catalogo"></main>
+
+<footer>
+  <div class="pie-in">
+    <div>
+      <strong id="pie-nombre"></strong>
+      <span id="pie-extra"></span>
+    </div>
+    <div id="pie-contacto"></div>
+  </div>
+</footer>
+
+<dialog id="detalle" aria-label="Detalle del producto"></dialog>
+
+<script src="datos.js"></script>
+<script>
+/* Los datos del catálogo viven en datos.js y se editan desde admin.html */
+const DATOS_BASE = (typeof DATOS !== "undefined" && DATOS) ? DATOS : {};
+const NEGOCIO = Object.assign({ nombre:"Ofertas 360 Habana", lema:"", telefono:"", ubicacion:"", horario:"" }, DATOS_BASE.negocio || {});
+const CATALOGO = DATOS_BASE.catalogo || [];
+
+/* =====================================================================
+   A PARTIR DE AQUÍ ES EL FUNCIONAMIENTO DE LA PÁGINA
+   ===================================================================== */
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const soloDigitos = s => String(s||"").replace(/\D/g,"");
+
+const estado = { cat: null, q: "" };
+const indice = {};   // id -> {producto, categoria, tipo}
+
+CATALOGO.forEach((c,ci)=>c.secciones.forEach((s,si)=>s.productos.forEach((p,pi)=>{
+  p._id = `${ci}-${si}-${pi}`;
+  indice[p._id] = { p, categoria:c.categoria, tipo:s.tipo };
+})));
+
+/* Imagen de relleno cuando un producto no tiene foto */
+const COLORES = [["#0E7C75","#0A5B56"],["#183652","#10263B"],["#9A5B00","#6E4000"],["#1D5C8A","#154468"],["#B9391A","#8A2A12"]];
+function relleno(nombre){
+  let h = 0; for (const ch of nombre) h = (h*31 + ch.charCodeAt(0)) >>> 0;
+  const [a,b] = COLORES[h % COLORES.length];
+  const letra = (nombre.trim()[0] || "?").toUpperCase();
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="300" fill="url(#g)"/><circle cx="330" cy="50" r="90" fill="#fff" opacity=".10"/><text x="50%" y="56%" text-anchor="middle" dominant-baseline="middle" font-family="Arial,sans-serif" font-weight="800" font-size="130" fill="#fff">${letra}</text></svg>`;
+  return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+}
+const fotosDe = p => (p.fotos && p.fotos.length) ? p.fotos : [relleno(p.nombre)];
+const imgTag = (src, p, alt) => `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onerror="this.onerror=null;this.src='${relleno(p.nombre).replace(/'/g,"%27")}'">`;
+
+function enlaceWA(tel, texto){ return `https://wa.me/${soloDigitos(tel)}?text=${encodeURIComponent(texto)}`; }
+
+/* ---------- Cabecera y pie ---------- */
+function pintarNegocio(){
+  document.title = `${NEGOCIO.nombre} - Catálogo`;
+  $("#nombre-negocio").textContent = NEGOCIO.nombre;
+  $("#lema").textContent = NEGOCIO.lema || "";
+  $("#acciones-hero").innerHTML =
+    `<a class="btn btn-wa" href="${enlaceWA(NEGOCIO.telefono, "Hola, vi su catálogo y quiero hacer una consulta.")}" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+     <a class="btn btn-llamar" href="tel:${soloDigitos(NEGOCIO.telefono) ? "+" + soloDigitos(NEGOCIO.telefono) : ""}">Llamar ${esc(NEGOCIO.telefono)}</a>`;
+  $("#pie-nombre").textContent = NEGOCIO.nombre;
+  $("#pie-extra").innerHTML = [NEGOCIO.ubicacion, NEGOCIO.horario].filter(Boolean).map(esc).join("<br>");
+  $("#pie-contacto").innerHTML = `Pedidos y consultas:<br><a href="tel:+${soloDigitos(NEGOCIO.telefono)}">${esc(NEGOCIO.telefono)}</a>`;
+}
+
+/* ---------- Categorías (botones) ---------- */
+function pintarChips(){
+  const chips = [`<button class="chip" data-cat="" aria-pressed="${estado.cat===null}">Todo</button>`]
+    .concat(CATALOGO.map((c,i)=>`<button class="chip" data-cat="${i}" aria-pressed="${estado.cat===i}">${esc(c.categoria)}</button>`));
+  $("#chips").innerHTML = chips.join("");
+}
+$("#chips").addEventListener("click", e=>{
+  const b = e.target.closest(".chip"); if(!b) return;
+  estado.cat = b.dataset.cat === "" ? null : Number(b.dataset.cat);
+  pintarChips(); pintarCatalogo();
+  window.scrollTo({top: Math.min(window.scrollY, $(".barra").offsetTop), behavior:"smooth"});
+});
+$("#buscador").addEventListener("input", e=>{ estado.q = e.target.value; pintarCatalogo(); });
+
+/* ---------- Catálogo ---------- */
+function tarjeta(p){
+  const f = fotosDe(p);
+  return `<button class="tarjeta" data-id="${p._id}">
+    <div class="foto">${imgTag(f[0], p, p.nombre)}${f.length>1 ? `<span class="nfotos">${f.length} fotos</span>` : ""}</div>
+    <div class="info">
+      <h4>${esc(p.nombre)}</h4>
+      ${p.descripcion ? `<p>${esc(p.descripcion)}</p>` : ""}
+      <div class="precio">${p.precio ? esc(p.precio) : "<small>Consultar precio</small>"}</div>
+    </div>
+  </button>`;
+}
+
+function pintarCatalogo(){
+  const q = norm(estado.q.trim());
+  let html = "";
+  CATALOGO.forEach((c,ci)=>{
+    if (estado.cat !== null && estado.cat !== ci) return;
+    let secs = "";
+    c.secciones.forEach(s=>{
+      const items = s.productos.filter(p => !q || norm(p.nombre + " " + (p.descripcion||"")).includes(q));
+      if (!items.length) return;
+      secs += `<div class="seccion"><h3>${esc(s.tipo)}</h3><div class="rejilla">${items.map(tarjeta).join("")}</div></div>`;
+    });
+    if (secs) html += `<section class="categoria"><h2>${esc(c.categoria)}</h2>${secs}</section>`;
+  });
+  $("#catalogo").innerHTML = html ||
+    `<div class="vacio"><strong>No encontramos productos con ese nombre</strong>Prueba con otra palabra o elige otra categoría.</div>`;
+}
+
+$("#catalogo").addEventListener("click", e=>{
+  const t = e.target.closest(".tarjeta"); if(!t) return;
+  abrirDetalle(t.dataset.id);
+});
+
+/* ---------- Detalle ---------- */
+const dlg = $("#detalle");
+function abrirDetalle(id){
+  const { p, categoria, tipo } = indice[id];
+  const fotos = fotosDe(p);
+  const tel = p.telefono || NEGOCIO.telefono;
+  const msg = `Hola, me interesa: ${p.nombre}${p.precio ? " (" + p.precio + ")" : ""}. ¿Está disponible?`;
+
+  dlg.innerHTML = `
+    <button class="cerrar" aria-label="Cerrar">&times;</button>
+    <div class="det">
+      <div class="gal">
+        <div class="gal-main" id="gal-main">${imgTag(fotos[0], p, p.nombre)}</div>
+        ${fotos.length>1 ? `<div class="miniaturas">${fotos.map((f,i)=>`<button class="mini" data-i="${i}" aria-label="Ver foto ${i+1}" ${i===0?'aria-current="true"':''}>${imgTag(f,p,"")}</button>`).join("")}</div>` : ""}
+      </div>
+      <div class="det-info">
+        <div class="ruta">${esc(categoria)} &rsaquo; ${esc(tipo)}</div>
+        <h2>${esc(p.nombre)}</h2>
+        <div class="precio">${p.precio ? esc(p.precio) : "<small>Consultar precio</small>"}</div>
+        ${p.descripcion ? `<p class="desc">${esc(p.descripcion)}</p>` : ""}
+        <p class="tel">Teléfono: ${esc(tel)}</p>
+        <div class="det-acciones">
+          <a class="btn btn-wa" href="${enlaceWA(tel, msg)}" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          <a class="btn btn-llamar" href="tel:+${soloDigitos(tel)}">Llamar ahora</a>
+        </div>
+      </div>
+    </div>`;
+
+  dlg.querySelector(".cerrar").onclick = () => dlg.close();
+  dlg.querySelectorAll(".mini").forEach(m => m.onclick = () => {
+    dlg.querySelectorAll(".mini").forEach(x => x.removeAttribute("aria-current"));
+    m.setAttribute("aria-current","true");
+    $("#gal-main").innerHTML = imgTag(fotos[Number(m.dataset.i)], p, p.nombre);
+  });
+  dlg.showModal();
+  dlg.scrollTop = 0;
+}
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });  // clic fuera = cerrar
+
+/* ---------- Inicio ---------- */
+pintarNegocio();
+pintarChips();
+pintarCatalogo();
+</script>
+</body>
+</html>
