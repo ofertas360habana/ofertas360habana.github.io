@@ -14,25 +14,31 @@ window.DATOS = {
           "tipo": "Cocina",
           "productos": [
             {
-              "nombre": "Arrocera eléctrica 1.8 L",
-              "precio": "35 USD",
-              "descripcion": "Cocción automática y función de mantener caliente. Incluye vaso medidor y cuchara.",
-              "telefono": "",
-              "fotos": []
+              "nombre": "Microondas Microwave Milexus color negro ⚫️",
+              "precio": "105 USD",
+              "descripcion": "20 litros \npotencia 700 watt \n105 usd con domicilio gratis a lugares cercanos🛻🛻\n Factura y garantía 15 días\n\nAceptamos Zelle USD y Moneda Nacional\n\nWhatsApp wa.me/5353390262",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/microondas-microwave-milexus-c-mxh3bgc21.jpg"
+              ]
             },
             {
-              "nombre": "Batidora de mano 300 W",
-              "precio": "22 USD",
-              "descripcion": "Dos velocidades. Fácil de limpiar. Garantía de 1 mes.",
-              "telefono": "",
-              "fotos": []
+              "nombre": "Cocina LG de 6 Hornillas",
+              "precio": "460 USD",
+              "descripcion": " 6 quemadores de gas\n♨️ Horno de gran capacidad\n🚪 Puerta de vidrio templado\n🍲 Parrillas resistentes y duraderas\n🎨 Acabado en acero inoxidable\n💵 Precio 460 USD \n🚚 Transporte incluido en algunas zonas\n",
+              "telefono": "+53390262",
+              "fotos": [
+                "fotos/cocina-lg-de-6-hornillas-mxh3bicf2.jpg"
+              ]
             },
             {
-              "nombre": "Olla reina 5 L",
-              "precio": "40 USD",
-              "descripcion": "Acero inoxidable con válvula de seguridad. Ideal para cocinar rápido y ahorrar energía.",
-              "telefono": "",
-              "fotos": []
+              "nombre": "Cocina milexus de 6 quemadores",
+              "precio": "340 USD",
+              "descripcion": "Tiene magneto y tapa de cristal \nLuz en el horno\n340 usd con Transporte incluido en algunas zonas\n\nAceptamos Zelle USD y Moneda Nacional\n\nWhatsApp wa.me/5353390262",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/cocina-milexus-de-6-quemadores-mxh3bjq73.jpg"
+              ]
             }
           ]
         },
@@ -40,18 +46,22 @@ window.DATOS = {
           "tipo": "Climatización",
           "productos": [
             {
-              "nombre": "Ventilador de pie 16\"",
-              "precio": "30 USD",
-              "descripcion": "Tres velocidades, oscilación y altura regulable.",
-              "telefono": "",
-              "fotos": []
+              "nombre": "Split Milexus 1Tonelada",
+              "precio": "260 USD",
+              "descripcion": "No es inverterr \n260 USD con transporte\n Factura y garantía 1mes 📝",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/split-milexus-1tonelada-mxh3blcl4.jpg"
+              ]
             },
             {
-              "nombre": "Ventilador recargable",
-              "precio": "45 USD",
-              "descripcion": "Batería de larga duración. Funciona durante los apagones. Incluye luz LED.",
-              "telefono": "",
-              "fotos": []
+              "nombre": "Split LG 1 Tonelada",
+              "precio": "450 USD",
+              "descripcion": "INVERTER\nIDEAL PARA LOS KIT SOLARES Y PANELES\nCON SUS TUBERIAS DE COBRE Y ACCESORIOS \n450💵💵CON 🛻 🛻 lugares cercanos\n\nAceptamos Zelle USD y Moneda Nacional\n\nWhatsApp wa.me/5353390262",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/split-lg-1-tonelada-mxh3bn705.jpg"
+              ]
             }
           ]
         }
