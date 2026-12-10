@@ -2,9 +2,9 @@ window.DATOS = {
   "negocio": {
     "nombre": "Ofertas 360 Habana",
     "lema": "Catálogo de productos. Escríbenos por WhatsApp y te lo reservamos.",
-    "telefono": "+53 5000 0000",
+    "telefono": "+53 53390262",
     "ubicacion": "La Habana, Cuba",
-    "horario": "Todos los días, 9:00 am a 7:00 pm"
+    "horario": "El almacén abre Todos los días, 9:30 am a 4:00 pm. Los pedidos se recogen a cualquier hora escríbanos y se le atenderá enseguida"
   },
   "catalogo": [
     {
