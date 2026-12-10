@@ -163,7 +163,7 @@ window.DATOS = {
       "categoria": "Hogar",
       "secciones": [
         {
-          "tipo": "Entretenimiento ",
+          "tipo": "Televisores",
           "productos": [
             {
               "nombre": "Televisor Smart Tv JMD de 43” pulgad",
