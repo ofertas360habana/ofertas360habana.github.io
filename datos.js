@@ -223,6 +223,24 @@ window.DATOS = {
               "fotos": [
                 "fotos/smart-tv-vision-32-pulgadas-mxh3vyzk10.jpg"
               ]
+            },
+            {
+              "nombre": "TV TCL DE 40 pulgadas Smart Tv",
+              "precio": "240 USD",
+              "descripcion": "con transporte gratis a lugares cercanos ✅\n\nFactura y garantía \n",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/tv-tcl-de-40-pulgadas-smart-tv-mxhq5buo1.jpg"
+              ]
+            },
+            {
+              "nombre": "TV de 65 pulgadas Samsung UHD",
+              "precio": "670 USD",
+              "descripcion": "con transporte gratis a lugares cercanos ✅\n\nFactura y garantía ",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/tv-de-65-pulgadas-samsung-uhd-mxhq5dxp2.jpg"
+              ]
             }
           ]
         }
