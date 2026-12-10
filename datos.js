@@ -70,7 +70,7 @@ window.DATOS = {
           "productos": [
             {
               "nombre": "Frío Refrigerador royal 8.5 pies",
-              "precio": "350",
+              "precio": "350 USD",
               "descripcion": "no inverter \nno es Congelación seca \nREBAJA!\n350 USD\ncon transporte gratis a lugares cercanos🚘\nfactura y garantía 1mes",
               "telefono": "+5353390262",
               "fotos": [
@@ -79,7 +79,7 @@ window.DATOS = {
             },
             {
               "nombre": "Frío Refrigerador Royal 8.5 pies con dispensador",
-              "precio": "385",
+              "precio": "385 USD",
               "descripcion": "congelación semi seca \nCAMBIO DE PRECIO‼️(Disponible solo 3 Unidades)\n385 USD",
               "telefono": "+5353390262",
               "fotos": [
@@ -88,7 +88,7 @@ window.DATOS = {
             },
             {
               "nombre": "Frío Refrigerador marca LEMAX de 10 pies",
-              "precio": "460",
+              "precio": "460 USD",
               "descripcion": "CONGELACIÓN SECA \n\n460 USD CON TRANSPORTE \nFACTURA Y 1 MES DE GARANTÍA\n\ncon transporte gratis a lugares cercanos🚘\n\nAceptamos Zelle USD y Moneda Nacional\n\nWhatsApp wa.me/5353390262",
               "telefono": "+5353390262",
               "fotos": [
@@ -97,7 +97,7 @@ window.DATOS = {
             },
             {
               "nombre": "Neveras Royal 3.5 pies y 10 pies",
-              "precio": "235 y 390",
+              "precio": "235 USD y 390 USD",
               "descripcion": "Nevera ROYAL 3.5 pies INVERTER con llave\n🛺 Transporte incluido en la habana\n🧾Factura y garantía: 1 M \n🪙 Precio: 235 USD 💰\n\nNEVERA ROYAL  10 PIES COLOR 🤍\nMEDIDAS:1025X625X885\nPrecio 390 💸💸CON 🛻 🛻LUGARES CÉNTRICOS \nFACTURA Y GARANTÍA 1MES",
               "telefono": "+5353390262",
               "fotos": [
@@ -106,7 +106,7 @@ window.DATOS = {
             },
             {
               "nombre": "NEVERA EKO 7 PIES",
-              "precio": "300",
+              "precio": "300 USD",
               "descripcion": "COLOR GRIS \n200 LTS\nPLASTICA POR DENTRO \nNO ES INVERTER \nVIENE CON SUS CIERRES, LLAVES Y LUZ INTERIOR LED \nMEDIDAS: 848X578X885\n300 usd💸💸CON Factura Garantía de 1 mes y 🛻🛻 lugares cercanos",
               "telefono": "+5353390262",
               "fotos": [
