@@ -16,7 +16,7 @@ window.DATOS = {
             {
               "nombre": "Microondas Microwave Milexus color negro ⚫️",
               "precio": "105 USD",
-              "descripcion": "20 litros \npotencia 700 watt \n105 usd con domicilio gratis a lugares cercanos🛻🛻\n Factura y garantía 15 días\n\nAceptamos Zelle USD y Moneda Nacional\n\nWhatsApp wa.me/5353390262",
+              "descripcion": "20 litros \npotencia 700 watt \ncon domicilio gratis a lugares cercanos🛻🛻\n Factura y garantía 15 días\n\nAceptamos Zelle USD y Moneda Nacional",
               "telefono": "+5353390262",
               "fotos": [
                 "fotos/microondas-microwave-milexus-c-mxh3bgc21.jpg"
@@ -25,8 +25,8 @@ window.DATOS = {
             {
               "nombre": "Cocina LG de 6 Hornillas",
               "precio": "460 USD",
-              "descripcion": " 6 quemadores de gas\n♨️ Horno de gran capacidad\n🚪 Puerta de vidrio templado\n🍲 Parrillas resistentes y duraderas\n🎨 Acabado en acero inoxidable\n💵 Precio 460 USD \n🚚 Transporte incluido en algunas zonas\n",
-              "telefono": "+53390262",
+              "descripcion": " 6 quemadores de gas\n♨️ Horno de gran capacidad\n🚪 Puerta de vidrio templado\n🍲 Parrillas resistentes y duraderas\n🎨 Acabado en acero inoxidable \n🚚 Transporte incluido en algunas zonas\n",
+              "telefono": "+5353390262",
               "fotos": [
                 "fotos/cocina-lg-de-6-hornillas-mxh3bicf2.jpg"
               ]
@@ -34,7 +34,7 @@ window.DATOS = {
             {
               "nombre": "Cocina milexus de 6 quemadores",
               "precio": "340 USD",
-              "descripcion": "Tiene magneto y tapa de cristal \nLuz en el horno\n340 usd con Transporte incluido en algunas zonas\n\nAceptamos Zelle USD y Moneda Nacional\n\nWhatsApp wa.me/5353390262",
+              "descripcion": "Tiene magneto y tapa de cristal \nLuz en el horno\ncon Transporte incluido en algunas zonas\n\nAceptamos Zelle USD y Moneda Nacional\n\nWhatsApp wa.me/5353390262",
               "telefono": "+5353390262",
               "fotos": [
                 "fotos/cocina-milexus-de-6-quemadores-mxh3bjq73.jpg"
@@ -64,47 +64,96 @@ window.DATOS = {
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "categoria": "Tecnología",
-      "secciones": [
+        },
         {
-          "tipo": "Celulares",
+          "tipo": "Refrigeradores y Neveras",
           "productos": [
             {
-              "nombre": "Celular 128 GB nuevo",
-              "precio": "180 USD",
-              "descripcion": "Pantalla de 6.5 pulgadas. Doble cámara. Incluye cargador y funda.",
-              "telefono": "",
-              "fotos": []
+              "nombre": "Frío Refrigerador royal 8.5 pies",
+              "precio": "350",
+              "descripcion": "no inverter \nno es Congelación seca \nREBAJA!\n350 USD\ncon transporte gratis a lugares cercanos🚘\nfactura y garantía 1mes",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/frio-refrigerador-royal-8-5-pi-mxh3vlla1.jpg"
+              ]
+            },
+            {
+              "nombre": "Frío Refrigerador Royal 8.5 pies con dispensador",
+              "precio": "385",
+              "descripcion": "congelación semi seca \nCAMBIO DE PRECIO‼️(Disponible solo 3 Unidades)\n385 USD",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/frio-refrigerador-royal-8-5-pi-mxh3vnp92.jpg"
+              ]
+            },
+            {
+              "nombre": "Frío Refrigerador marca LEMAX de 10 pies",
+              "precio": "460",
+              "descripcion": "CONGELACIÓN SECA \n\n460 USD CON TRANSPORTE \nFACTURA Y 1 MES DE GARANTÍA\n\ncon transporte gratis a lugares cercanos🚘\n\nAceptamos Zelle USD y Moneda Nacional\n\nWhatsApp wa.me/5353390262",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/frio-refrigerador-marca-lemax--mxh3vp3n3.jpg"
+              ]
+            },
+            {
+              "nombre": "Neveras Royal 3.5 pies y 10 pies",
+              "precio": "235 y 390",
+              "descripcion": "Nevera ROYAL 3.5 pies INVERTER con llave\n🛺 Transporte incluido en la habana\n🧾Factura y garantía: 1 M \n🪙 Precio: 235 USD 💰\n\nNEVERA ROYAL  10 PIES COLOR 🤍\nMEDIDAS:1025X625X885\nPrecio 390 💸💸CON 🛻 🛻LUGARES CÉNTRICOS \nFACTURA Y GARANTÍA 1MES",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/neveras-royal-3-5-pies-y-10-pi-mxh3vqhl4.jpg"
+              ]
+            },
+            {
+              "nombre": "NEVERA EKO 7 PIES",
+              "precio": "300",
+              "descripcion": "COLOR GRIS \n200 LTS\nPLASTICA POR DENTRO \nNO ES INVERTER \nVIENE CON SUS CIERRES, LLAVES Y LUZ INTERIOR LED \nMEDIDAS: 848X578X885\n300 usd💸💸CON Factura Garantía de 1 mes y 🛻🛻 lugares cercanos",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/nevera-eko-7-pies-mxh3vs185.jpg"
+              ]
             }
           ]
         },
         {
-          "tipo": "Accesorios",
+          "tipo": "Lavadoras",
           "productos": [
             {
-              "nombre": "Power bank 20 000 mAh",
-              "precio": "18 USD",
-              "descripcion": "Dos puertos USB. Carga rápida. Indicador de batería.",
-              "telefono": "",
-              "fotos": []
+              "nombre": "Lavadora Automática LG",
+              "precio": "300 USD",
+              "descripcion": "9KGS Color Gris \nAgua Fría Y Agua Caliente\nNo es inverter\nMEDIDAS:520X530X900\nTodas con Factura, garantía y Transporte Gratis a lugares cercanos \n\nAceptamos Zelle USD y Moneda Nacional\n",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/lavadora-automatica-lg-mxh3vtam6.jpg"
+              ]
             },
             {
-              "nombre": "Audífonos inalámbricos",
-              "precio": "15 USD",
-              "descripcion": "Bluetooth 5.0 con estuche de carga. Hasta 4 horas de uso continuo.",
-              "telefono": "",
-              "fotos": []
-            },
+              "nombre": "Lavadora Samsung",
+              "precio": "300 USD",
+              "descripcion": "9 kg \nInverter( agua fria )",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/lavadora-samsung-mxh3vuml7.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoria": "Navidad",
+      "secciones": [
+        {
+          "tipo": "Muñecos",
+          "productos": [
             {
-              "nombre": "Cargador rápido 25 W",
-              "precio": "8 USD",
-              "descripcion": "Compatible con la mayoría de celulares. Cable tipo C incluido.",
-              "telefono": "",
-              "fotos": []
+              "nombre": "Muñeco de Nieve Inflable",
+              "precio": "50 USD",
+              "descripcion": "Medida: 1.20\nIdeal para tu hogar o negocio\nFacil de instalar\nLuz interna\ncon transporte gratis a lugares cercanos ",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/muneco-de-nieve-inflable-mxh3vw458.jpg"
+              ]
             }
           ]
         }
@@ -114,21 +163,25 @@ window.DATOS = {
       "categoria": "Hogar",
       "secciones": [
         {
-          "tipo": "Iluminación",
+          "tipo": "Entretenimiento ",
           "productos": [
             {
-              "nombre": "Lámpara recargable LED",
-              "precio": "12 USD",
-              "descripcion": "Hasta 8 horas de luz. Recarga por USB.",
-              "telefono": "",
-              "fotos": []
+              "nombre": "Televisor Smart Tv JMD de 43” pulgad",
+              "precio": "255 USD",
+              "descripcion": "con la mensajería gratis a lugares cercanos\n2 MANDOS Y BASE FIJA A LA PARED\ncon cajita externa 270 USD\nFactura y garantía 1mes\n\nAceptamos Zelle USD y Moneda Nacional\n",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/televisor-smart-tv-jmd-de-43-p-mxh3vxiw9.jpg"
+              ]
             },
             {
-              "nombre": "Bombillo LED 12 W (paquete de 4)",
-              "precio": "10 USD",
-              "descripcion": "Luz blanca. Bajo consumo.",
-              "telefono": "",
-              "fotos": []
+              "nombre": "Smart Tv Vision 32 pulgadas",
+              "precio": "195 USD",
+              "descripcion": "con cajita interna y soporte a la pared \n195 USD con transporte lugares cercanos \n\nFactura y garantía 1mes\n\nAceptamos Zelle USD y Moneda Nacional\n",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/smart-tv-vision-32-pulgadas-mxh3vyzk10.jpg"
+              ]
             }
           ]
         }
