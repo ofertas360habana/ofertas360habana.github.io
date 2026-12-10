@@ -66,7 +66,7 @@ window.DATOS = {
           ]
         },
         {
-          "tipo": "Refrigeradores y Neveras",
+          "tipo": "Refrigeradores ",
           "productos": [
             {
               "nombre": "Frío Refrigerador royal 8.5 pies",
@@ -96,21 +96,30 @@ window.DATOS = {
               ]
             },
             {
-              "nombre": "Neveras Royal 3.5 pies y 10 pies",
-              "precio": "235 USD y 390 USD",
-              "descripcion": "Nevera ROYAL 3.5 pies INVERTER con llave\n🛺 Transporte incluido en la habana\n🧾Factura y garantía: 1 M \n🪙 Precio: 235 USD 💰\n\nNEVERA ROYAL  10 PIES COLOR 🤍\nMEDIDAS:1025X625X885\nPrecio 390 💸💸CON 🛻 🛻LUGARES CÉNTRICOS \nFACTURA Y GARANTÍA 1MES",
+              "nombre": "Refrigerador Lemax 7 pies",
+              "precio": "355 USD",
+              "descripcion": "con mensajeria gratis a lugares cercanos\nEFECTO ESPEJO \n\nCONGELACION SECA\nMEDIDAS:\nANCHO 58 CM\nPROFUNDIDAD 62 CM\nALTURA 151 CM\n\nAceptamos Zelle USD y Moneda Nacional",
               "telefono": "+5353390262",
               "fotos": [
-                "fotos/neveras-royal-3-5-pies-y-10-pi-mxh3vqhl4.jpg"
+                "fotos/refrigerador-lemax-7-pies-mxh5tg9x1.jpg"
               ]
             },
             {
-              "nombre": "NEVERA EKO 7 PIES",
-              "precio": "300 USD",
-              "descripcion": "COLOR GRIS \n200 LTS\nPLASTICA POR DENTRO \nNO ES INVERTER \nVIENE CON SUS CIERRES, LLAVES Y LUZ INTERIOR LED \nMEDIDAS: 848X578X885\n300 usd💸💸CON Factura Garantía de 1 mes y 🛻🛻 lugares cercanos",
+              "nombre": "Refrigerador premiun de 11.7 pies con dispensador",
+              "precio": "590 USD",
+              "descripcion": "mensajería a lugares cercanos\n\nAceptamos Zelle USD y Moneda Nacional",
               "telefono": "+5353390262",
               "fotos": [
-                "fotos/nevera-eko-7-pies-mxh3vs185.jpg"
+                "fotos/refrigerador-premiun-de-11-7-p-mxh5tiab2.jpg"
+              ]
+            },
+            {
+              "nombre": "Refrigerador sankey de 22 pies ( estilo frances)",
+              "precio": "1370 USD",
+              "descripcion": "Inverter\nEfecto espejo \nCongelacion seca \ncon mensajeria gratis a lugares cercanos\nHay blancos tambien\n\nAceptamos Zelle USD y Moneda Nacional\n",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/refrigerador-sankey-de-22-pies-mxh5tjjo3.jpg"
               ]
             }
           ]
@@ -134,6 +143,38 @@ window.DATOS = {
               "telefono": "+5353390262",
               "fotos": [
                 "fotos/lavadora-samsung-mxh3vuml7.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "Neveras",
+          "productos": [
+            {
+              "nombre": "Neveras Royal 3.5 y 10 pies",
+              "precio": "235 USD, 390 USD",
+              "descripcion": "Nevera ROYAL 3.5 pies INVERTER con llave\n🛺 Transporte incluido en la habana\n🧾Factura y garantía: 1 M \n\nNEVERA ROYAL  10 PIES COLOR 🤍\nMEDIDAS:1025X625X885\nCON 🛻 🛻LUGARES CÉNTRICOS \nFACTURA Y GARANTÍA 1MES",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/neveras-royal-3-5-y-10-pies-mxh5tkuh4.jpg"
+              ]
+            },
+            {
+              "nombre": "Nevera Royal 7.8 pies",
+              "precio": "315 USD",
+              "descripcion": "Inverter \n▪︎ Ideal para ecoflow y sistemas solares\n▪︎ Garantía 1 mes \n▪︎  Factura y *MENSAJERÍA INCLUÍDA* lugares cercanos🛻🛻",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/nevera-royal-7-8-pies-mxh5tm8b5.jpg"
+              ]
+            },
+            {
+              "nombre": "NEVERA EKO 7 PIES",
+              "precio": "300 USD",
+              "descripcion": "COLOR GRIS \n200 LTS\nPLASTICA POR DENTRO \nNO ES INVERTER \nVIENE CON SUS CIERRES, LLAVES Y LUZ INTERIOR LED \nMEDIDAS: 848X578X885\nCON Factura Garantía de 1 mes y 🛻🛻 lugares cercanos",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/nevera-eko-7-pies-mxh5tngy6.jpg"
               ]
             }
           ]
