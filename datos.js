@@ -217,11 +217,11 @@ window.DATOS = {
             },
             {
               "nombre": "Smart Tv Vision 32 pulgadas",
-              "precio": "195 USD",
-              "descripcion": "con cajita interna y soporte a la pared \n195 USD con transporte lugares cercanos \n\nFactura y garantía 1mes\n\nAceptamos Zelle USD y Moneda Nacional\n",
+              "precio": "200 USD",
+              "descripcion": "con cajita interna y soporte a la pared \ncon transporte lugares cercanos \n\nFactura y garantía 1mes\n\nAceptamos Zelle USD y Moneda Nacional\n",
               "telefono": "+5353390262",
               "fotos": [
-                "fotos/smart-tv-vision-32-pulgadas-mxh3vyzk10.jpg"
+                "fotos/smart-tv-vision-32-pulgadas-mxhsx3pj1.jpg"
               ]
             },
             {
