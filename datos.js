@@ -74,7 +74,7 @@ window.DATOS = {
               "descripcion": "no inverter \nno es Congelación seca \nREBAJA!\ncon transporte gratis a lugares cercanos🚘\nfactura y garantía 1mes",
               "telefono": "+5353390262",
               "fotos": [
-                "fotos/frio-refrigerador-royal-8-5-pi-mxiyub931.jpg"
+                "fotos/frio-refrigerador-royal-8-5-pi-mxiyuwww1.jpg"
               ]
             },
             {
