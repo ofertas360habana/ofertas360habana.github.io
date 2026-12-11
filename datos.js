@@ -70,11 +70,11 @@ window.DATOS = {
           "productos": [
             {
               "nombre": "Frío Refrigerador royal 8.5 pies",
-              "precio": "350 USD",
-              "descripcion": "no inverter \nno es Congelación seca \nREBAJA!\n350 USD\ncon transporte gratis a lugares cercanos🚘\nfactura y garantía 1mes",
+              "precio": "340 USD",
+              "descripcion": "no inverter \nno es Congelación seca \nREBAJA!\ncon transporte gratis a lugares cercanos🚘\nfactura y garantía 1mes",
               "telefono": "+5353390262",
               "fotos": [
-                "fotos/frio-refrigerador-royal-8-5-pi-mxh3vlla1.jpg"
+                "fotos/frio-refrigerador-royal-8-5-pi-mxiyub931.jpg"
               ]
             },
             {
@@ -151,12 +151,12 @@ window.DATOS = {
           "tipo": "Neveras",
           "productos": [
             {
-              "nombre": "Neveras Royal 3.5 y 10 pies",
-              "precio": "235 USD, 390 USD",
-              "descripcion": "Nevera ROYAL 3.5 pies INVERTER con llave\n🛺 Transporte incluido en la habana\n🧾Factura y garantía: 1 M \n\nNEVERA ROYAL  10 PIES COLOR 🤍\nMEDIDAS:1025X625X885\nCON 🛻 🛻LUGARES CÉNTRICOS \nFACTURA Y GARANTÍA 1MES",
+              "nombre": "Neveras Royal 3.5",
+              "precio": "235 USD",
+              "descripcion": "Nevera ROYAL 3.5 pies INVERTER con llave\n🛺 Transporte incluido en la habana\n🧾Factura y garantía: 1 M ",
               "telefono": "+5353390262",
               "fotos": [
-                "fotos/neveras-royal-3-5-y-10-pies-mxh5tkuh4.jpg"
+                "fotos/neveras-royal-3-5-mxiyud9d2.jpg"
               ]
             },
             {
@@ -175,6 +175,15 @@ window.DATOS = {
               "telefono": "+5353390262",
               "fotos": [
                 "fotos/nevera-eko-7-pies-mxh5tngy6.jpg"
+              ]
+            },
+            {
+              "nombre": "NEVERA ROYAL  10 PIES COLOR 🤍",
+              "precio": "390 USD",
+              "descripcion": "MEDIDAS:1025X625X885\nCON 🛻 🛻LUGARES CERCANOS\nFACTURA Y GARANTÍA 1MES\n\nAceptamos Zelle USD y Moneda Nacional",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/nevera-royal-10-pies-color-mxiyuekm3.jpg"
               ]
             }
           ]
