@@ -114,24 +114,6 @@ window.DATOS = {
               ]
             },
             {
-              "nombre": "Frío Refrigerador marca LEMAX de 10 pies",
-              "precio": "460 USD",
-              "descripcion": "CONGELACIÓN SECA \n\n460 USD CON TRANSPORTE \nFACTURA Y 1 MES DE GARANTÍA\n\ncon transporte gratis a lugares cercanos🚘\n\nAceptamos Zelle USD y Moneda Nacional\n\nWhatsApp wa.me/5353390262",
-              "telefono": "+5353390262",
-              "fotos": [
-                "fotos/frio-refrigerador-marca-lemax--mxh3vp3n3.jpg"
-              ]
-            },
-            {
-              "nombre": "Refrigerador Lemax 7 pies",
-              "precio": "355 USD",
-              "descripcion": "con mensajeria gratis a lugares cercanos\nEFECTO ESPEJO \n\nCONGELACION SECA\nMEDIDAS:\nANCHO 58 CM\nPROFUNDIDAD 62 CM\nALTURA 151 CM\n\nAceptamos Zelle USD y Moneda Nacional",
-              "telefono": "+5353390262",
-              "fotos": [
-                "fotos/refrigerador-lemax-7-pies-mxh5tg9x1.jpg"
-              ]
-            },
-            {
               "nombre": "Refrigerador premiun de 11.7 pies con dispensador",
               "precio": "590 USD",
               "descripcion": "mensajería a lugares cercanos\n\nAceptamos Zelle USD y Moneda Nacional",
