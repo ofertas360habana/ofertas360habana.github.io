@@ -230,6 +230,15 @@ window.DATOS = {
               "fotos": [
                 "fotos/nevera-royal-10-pies-color-mxjuzaas7.jpg"
               ]
+            },
+            {
+              "nombre": "*Nevera Milexus de 16cuft*",
+              "precio": "670 USD",
+              "descripcion": "- Modelo: ML-CF-459\n- Capacidad: 459 litros / 16 pies cúbicos\n- Funciones: Doble puerta / doble tapa, con capacidad para enfriar y congelar (por debajo de -22 °C)\n- Voltaje: 110V – 60 Hz\n- Dimensiones aproximadas: 138 x 77x 95cm\n- Accesorios incluidos: Ruedas para facilitar la movilidad, agarraderas, llave y sistema de cierre\n- Función de congelación o mantenimiento \n- Gas refrigerante R600\n\nAceptamos Zelle USD y Moneda Nacional",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/nevera-milexus-de-16cuft-mxjwo00r1.jpg"
+              ]
             }
           ]
         }
