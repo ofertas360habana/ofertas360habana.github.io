@@ -245,11 +245,7 @@ window.DATOS = {
       ]
     },
     {
-      "categoria": "Navidad",
-      "secciones": []
-    },
-    {
-      "categoria": "Hogar",
+      "categoria": "Televisores y Cajitas",
       "secciones": [
         {
           "tipo": "Televisores",
