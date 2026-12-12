@@ -15,11 +15,11 @@ window.DATOS = {
           "productos": [
             {
               "nombre": "Microondas Microwave Milexus color negro ⚫️",
-              "precio": "105 USD",
+              "precio": "100 USD",
               "descripcion": "20 litros \npotencia 700 watt \ncon domicilio gratis a lugares cercanos🛻🛻\n Factura y garantía 15 días\n\nAceptamos Zelle USD y Moneda Nacional",
               "telefono": "+5353390262",
               "fotos": [
-                "fotos/microondas-microwave-milexus-c-mxh3bgc21.jpg"
+                "fotos/microondas-microwave-milexus-c-mxjuq5xs1.jpg"
               ]
             },
             {
@@ -38,6 +38,15 @@ window.DATOS = {
               "telefono": "+5353390262",
               "fotos": [
                 "fotos/cocina-milexus-de-6-quemadores-mxh3bjq73.jpg"
+              ]
+            },
+            {
+              "nombre": "Cocina de gas Royal con horno",
+              "precio": "220 USD",
+              "descripcion": "Sin magneto ni luz en el horno\ncon Factura, Garantía y Transporte Gratis a lugares cercanos \nAceptamos Zelle USD y Moneda Nacional",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/cocina-de-gas-royal-con-horno-mxjuq7xy2.jpg"
               ]
             }
           ]
@@ -61,6 +70,24 @@ window.DATOS = {
               "telefono": "+5353390262",
               "fotos": [
                 "fotos/split-lg-1-tonelada-mxh3bn705.jpg"
+              ]
+            },
+            {
+              "nombre": "AIRE ACONDICIONADO PORTÁTIL – 1/4 TONELADA",
+              "precio": "245 USD",
+              "descripcion": " Características técnicas:\n\n* Capacidad: (3300 BTU/h)\n* Voltaje: 110V\n* 60Hz\n* Consumo: 436W\n* Dimensiones: 39x45x52 cm \n* Display digital táctil y Control remoto inalámbrico\nIncluye accesorios para uso opcional (direccionador flexible de aire frío, 4 patas de goma, conducto flexible de salida de aire caliente, pieza para espacio de ventana, bolsa de drenaje)\ncon Factura y Mensajeria gratis a lugares cercanos\n📝15 días de garantía\n\nAceptamos Zelle USD y Moneda Nacional",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/aire-acondicionado-portatil-1--mxjuq93j3.jpg"
+              ]
+            },
+            {
+              "nombre": "Ventilador industrial Royal",
+              "precio": "150 USD",
+              "descripcion": "Todas con Factura, garantía y Transporte Gratis a lugares cercanos \n\nAceptamos Zelle USD y Moneda Nacional",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/ventilador-industrial-royal-mxjuqac44.jpg"
               ]
             }
           ]
@@ -121,6 +148,15 @@ window.DATOS = {
               "fotos": [
                 "fotos/refrigerador-sankey-de-22-pies-mxh5tjjo3.jpg"
               ]
+            },
+            {
+              "nombre": "Refrigerador royal de 10 pies",
+              "precio": "480 USD",
+              "descripcion": " Inverter  Congelación seca \nGarantía, Factura y Mensajeria gratis a lugares cercanos\nAceptamos Zelle USD y Moneda Nacional",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/refrigerador-royal-de-10-pies-mxjuz6en5.jpg"
+              ]
             }
           ]
         },
@@ -143,6 +179,15 @@ window.DATOS = {
               "telefono": "+5353390262",
               "fotos": [
                 "fotos/lavadora-samsung-mxh3vuml7.jpg"
+              ]
+            },
+            {
+              "nombre": "Semi automática de 7 KG Milexus",
+              "precio": "210 USD",
+              "descripcion": "Todas con Factura, Garantía y Transporte Gratis a lugares cercanos \nAceptamos Zelle USD y Moneda Nacional",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/semi-automatica-de-7-kg-milexu-mxjuz8kk6.jpg"
               ]
             }
           ]
@@ -179,11 +224,11 @@ window.DATOS = {
             },
             {
               "nombre": "NEVERA ROYAL  10 PIES COLOR 🤍",
-              "precio": "390 USD",
+              "precio": "385 USD",
               "descripcion": "MEDIDAS:1025X625X885\nCON 🛻 🛻LUGARES CERCANOS\nFACTURA Y GARANTÍA 1MES\n\nAceptamos Zelle USD y Moneda Nacional",
               "telefono": "+5353390262",
               "fotos": [
-                "fotos/nevera-royal-10-pies-color-mxiyuekm3.jpg"
+                "fotos/nevera-royal-10-pies-color-mxjuzaas7.jpg"
               ]
             }
           ]
@@ -192,22 +237,7 @@ window.DATOS = {
     },
     {
       "categoria": "Navidad",
-      "secciones": [
-        {
-          "tipo": "Muñecos",
-          "productos": [
-            {
-              "nombre": "Muñeco de Nieve Inflable",
-              "precio": "50 USD",
-              "descripcion": "Medida: 1.20\nIdeal para tu hogar o negocio\nFacil de instalar\nLuz interna\ncon transporte gratis a lugares cercanos ",
-              "telefono": "+5353390262",
-              "fotos": [
-                "fotos/muneco-de-nieve-inflable-mxh3vw458.jpg"
-              ]
-            }
-          ]
-        }
-      ]
+      "secciones": []
     },
     {
       "categoria": "Hogar",
