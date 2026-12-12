@@ -189,6 +189,24 @@ window.DATOS = {
               "fotos": [
                 "fotos/semi-automatica-de-7-kg-milexu-mxjuz8kk6.jpg"
               ]
+            },
+            {
+              "nombre": "Secadora al vapor Eko 8 kg",
+              "precio": "320 USD",
+              "descripcion": "Aceptamos Zelle USD y Moneda Nacional",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/secadora-al-vapor-eko-8-kg-mxjwtrhz1.jpg"
+              ]
+            },
+            {
+              "nombre": "Lavadora secadora  al vapor eko de 11 kg",
+              "precio": "570 USD",
+              "descripcion": "Aceptamos Zelle USD y Moneda Nacional",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/lavadora-secadora-al-vapor-eko-mxjwttil2.jpg"
+              ]
             }
           ]
         },
