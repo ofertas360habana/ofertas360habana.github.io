@@ -106,11 +106,11 @@ window.DATOS = {
             },
             {
               "nombre": "Frío Refrigerador Royal 8.5 pies con dispensador",
-              "precio": "385 USD",
-              "descripcion": "congelación semi seca \nCAMBIO DE PRECIO‼️(Disponible solo 3 Unidades)\n385 USD",
+              "precio": "375 USD",
+              "descripcion": "congelación semi seca \nCAMBIO DE PRECIO‼️(Disponible solo 3 Unidades)",
               "telefono": "+5353390262",
               "fotos": [
-                "fotos/frio-refrigerador-royal-8-5-pi-mxh3vnp92.jpg"
+                "fotos/frio-refrigerador-royal-8-5-pi-mxmfui791.jpg"
               ]
             },
             {
