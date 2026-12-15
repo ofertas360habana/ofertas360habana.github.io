@@ -165,11 +165,11 @@ window.DATOS = {
             },
             {
               "nombre": "Semi automática de 7 KG Milexus",
-              "precio": "210 USD",
+              "precio": "200 USD",
               "descripcion": "Todas con Factura, Garantía y Transporte Gratis a lugares cercanos \nAceptamos Zelle USD y Moneda Nacional",
               "telefono": "+5353390262",
               "fotos": [
-                "fotos/semi-automatica-de-7-kg-milexu-mxjuz8kk6.jpg"
+                "fotos/semi-automatica-de-7-kg-milexu-mxp58vmf1.jpg"
               ]
             },
             {
