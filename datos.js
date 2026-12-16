@@ -285,6 +285,15 @@ window.DATOS = {
               "fotos": [
                 "fotos/tv-de-65-pulgadas-samsung-uhd-mxhq5dxp2.jpg"
               ]
+            },
+            {
+              "nombre": "Smart Tv Vision 32” Pulgadas",
+              "precio": "200 USD",
+              "descripcion": "Soporte y Cajita interna \ncon factura, garantía y transporte gratis a lugares cercanos🚘\n\nAceptamos Zelle USD y Moneda Nacional",
+              "telefono": "+5353390262",
+              "fotos": [
+                "fotos/smart-tv-vision-32-pulgadas-mxpo40du1.jpg"
+              ]
             }
           ]
         }
